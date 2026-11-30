@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Les Contamines</title>
+  <!-- fond : vert sapin du site (pine), coins arrondis -->
+  <rect width="64" height="64" rx="14" fill="#2D5A3D"/>
+  <!-- soleil doré (gold) -->
+  <circle cx="46" cy="17" r="6.5" fill="#C9A84C"/>
+  <!-- massif : pic arrière (ciel) puis pic avant (crème) -->
+  <path d="M6 52 L24 24 L33 37 L40 28 L58 52 Z" fill="#4A8EA8"/>
+  <path d="M6 52 L24 24 L42 52 Z" fill="#FBF7F2"/>
+  <!-- neige sur le pic avant, crête dentelée -->
+  <path d="M24 24 L30.4 34 L27.2 32 L24 35 L20.8 32 L17.6 34 Z" fill="#FFFFFF"/>
+  <!-- ombre du versant droit, pour lire le relief en 16 px -->
+  <path d="M24 24 L42 52 L31 52 Z" fill="#D4EEF7" opacity="0.55"/>
+</svg>
