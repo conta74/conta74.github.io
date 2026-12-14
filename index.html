@@ -47,7 +47,7 @@
         "additionalType": "Apartment",
         "image": [
             "https://www.conta74.fr/img/hero-montagne.jpg",
-            "https://www.conta74.fr/img/interieur-sejour.jpg",
+            "https://www.conta74.fr/img/interieur-cuisine.jpg",
             "https://www.conta74.fr/img/residence-panorama-ete.jpg",
             "https://www.conta74.fr/img/interieur-chambre-lit.jpg",
             "https://www.conta74.fr/img/interieur-cuisine-equip.jpg",
@@ -482,20 +482,14 @@ window.addEventListener('scroll', () => {
 // Trois groupes seulement : 'studio' (intérieur), 'ete', 'hiver'. L'ordre de la liste est l'ordre d'affichage.
 const GROUPES = { studio: 'Le studio', ete: 'Été', hiver: 'Hiver' };
 const PHOTOS = [
-    // ── Le studio ──
-    { src: 'img/interieur-chambre-lit.jpg', label: 'Chambre avec lit double du studio Les Contamines', cat: 'studio' },
-    { src: 'img/interieur-lit-ferme.jpg', label: 'Lit escamotable fermé — gain de place', cat: 'studio' },
-    { src: 'img/interieur-lit-table.jpg', label: 'Espace séjour avec table et lit', cat: 'studio' },
-    { src: 'img/interieur-sejour.jpg', label: 'Séjour du studio de vacances', cat: 'studio' },
-    { src: 'img/interieur-repas-jardin.jpg', label: 'Coin repas avec vue sur le jardin', cat: 'studio' },
-    { src: 'img/interieur-coin-repas.jpg', label: 'Coin repas du studio', cat: 'studio' },
-    { src: 'img/interieur-cuisine-equip.jpg', label: 'Cuisine entièrement équipée — plaques, micro-ondes, Nespresso', cat: 'studio' },
-    { src: 'img/interieur-cuisine.jpg', label: 'Cuisine du studio Les Contamines-Montjoie', cat: 'studio' },
-    { src: 'img/interieur-kitchenette.jpg', label: 'Kitchenette équipée', cat: 'studio' },
-    { src: 'img/interieur-cabine-deco.jpg', label: 'Cabine avec lits superposés décorée style montagne', cat: 'studio' },
-    { src: 'img/interieur-cabine-lits.jpg', label: 'Cabine enfants — lits superposés ambiance montagne', cat: 'studio' },
-    { src: 'img/interieur-douche.jpg', label: 'Salle de bain avec douche', cat: 'studio' },
-    { src: 'img/interieur-raclette.jpg', label: 'Soirée raclette au studio', cat: 'studio' },
+    // ── Le studio (rénové en 2026) ──
+    { src: 'img/interieur-chambre-lit.jpg', label: 'Lit double escamotable avec rangements — studio rénové', cat: 'studio' },
+    { src: 'img/interieur-cuisine.jpg', label: 'Cuisine neuve entièrement équipée — Les Contamines-Montjoie', cat: 'studio' },
+    { src: 'img/interieur-cuisine-equip.jpg', label: 'Cuisine rénovée — cuisinière Rosières, micro-ondes, plan de travail', cat: 'studio' },
+    { src: 'img/interieur-douche.jpg', label: "Salle d'eau neuve — douche, lavabo et lave-linge", cat: 'studio' },
+    { src: 'img/interieur-entree-lits.jpg', label: 'Lits superposés dans l\'entrée du studio', cat: 'studio' },
+    { src: 'img/interieur-cabine-lits.jpg', label: 'Cabine — lits superposés ambiance montagne', cat: 'studio' },
+    { src: 'img/interieur-cabine-deco.jpg', label: 'Cabine enfants décorée style montagne', cat: 'studio' },
     // ── Été ──
     { src: 'img/residence-panorama-ete.jpg', label: 'Résidence Les Hameaux du Lay — panorama été', cat: 'ete' },
     { src: 'img/residence-ensemble-ete.jpg', label: 'Vue d\'ensemble de la résidence en été', cat: 'ete' },
